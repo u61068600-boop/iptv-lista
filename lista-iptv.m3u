@@ -1,0 +1,28 @@
+#EXTM3U
+
+#EXTINF:-1 group-title="Abertos",Band
+https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/chunklist.m3u8
+
+#EXTINF:-1 group-title="Abertos",TV Cultura
+https://player-tvcultura.stream.uol.com.br/live/tvcultura_lsd.m3u8?vhost=player-tvcultura.stream.uol.com.br
+
+#EXTINF:-1 group-title="Notícias",Record News
+https://run-rnw-rn.otteravision.com/rnw/rn/rnw_rn_720p_high.m3u8
+
+#EXTINF:-1 group-title="Públicos",TV Brasil
+https://tvbrasil-stream.ebc.com.br/EBC_HD-avc1_1200000=10002.m3u8
+
+#EXTINF:-1 group-title="Religiosos",Rede Vida
+https://d12e4o88jd8gex.cloudfront.net/out/v1/cea3de0b76ac4e82ab8ee0fd3f17ce12/index_2.m3u8
+
+#EXTINF:-1 group-title="Religiosos",TV Aparecida
+https://cdn.live.br1.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/chunklist.m3u8
+
+#EXTINF:-1 group-title="Agro",Terraviva
+https://live.eu-north-1b.cf.dmcdn.net/sec2(028SuQsclJEQfPxGtgLPT2YLk3JlXBWzaP-CYayu5AzmF98IeqKL0vhfVcvBhVspGSH7N0NaJYkoYaSGeHffvNQtdyvP3u7NWgPGZrjMPTVmc94Qzapi80anR3E1m1cF)/dm/3/x8qceqq/s/live-480.m3u8#cell=lcf-eu-north-1b
+
+#EXTINF:-1 group-title="Alternativos",Rede Brasil
+https://redebrasil.nuvemplay.live/hls/stream.m3u8
+
+#EXTINF:-1 group-title="Esportes",CazéTV
+https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/480p-cc/index.m3u8
